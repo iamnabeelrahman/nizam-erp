@@ -1,0 +1,8 @@
+packages:
+  - "backend"
+
+pmOnFail: ignore
+
+minimumReleaseAgeExclude:
+  - '@next/*'
+  - next
